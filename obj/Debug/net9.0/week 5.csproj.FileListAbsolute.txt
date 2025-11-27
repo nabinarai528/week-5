@@ -12,3 +12,4 @@ C:\Users\Dell\Documents\week 5\obj\Debug\net9.0\refint\week 5.dll
 C:\Users\Dell\Documents\week 5\obj\Debug\net9.0\week 5.pdb
 C:\Users\Dell\Documents\week 5\obj\Debug\net9.0\week 5.genruntimeconfig.cache
 C:\Users\Dell\Documents\week 5\obj\Debug\net9.0\ref\week 5.dll
+C:\Users\Dell\Documents\week 5\obj\Debug\net9.0\week 5.sourcelink.json

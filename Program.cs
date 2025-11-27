@@ -1,9 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 
-// ------------------------------
 // TASK 1: Encapsulation
-// ------------------------------
 class BankAccount
 {
     private string accountNumber;
@@ -59,9 +57,7 @@ class BankAccount
     }
 }
 
-// ------------------------------
 // TASK 2: Inheritance
-// ------------------------------
 class Vehicle
 {
     public string Brand { get; set; }
@@ -98,9 +94,7 @@ class Motorcycle : Vehicle
     }
 }
 
-// ------------------------------
-// TASK 3A: Polymorphism (Method Overloading)
-// ------------------------------
+// TASK 3: Polymorphism (Method Overloading)
 class Printer
 {
     public void Print(string message)
@@ -119,9 +113,8 @@ class Printer
     }
 }
 
-// ------------------------------
-// TASK 3B: Polymorphism (Method Overriding)
-// ------------------------------
+
+// TASK 3(part 2) : Polymorphism (Method Overriding)
 class Teacher
 {
     public string Name { get; set; }
@@ -150,9 +143,7 @@ class EnglishTeacher : Teacher
     // No override required
 }
 
-// ------------------------------
 // TASK 4: Abstraction
-// ------------------------------
 abstract class AbsVehicle
 {
     public abstract void StartEngine();
@@ -176,9 +167,7 @@ class AbsBike : AbsVehicle
     public override void StopEngine() => Console.WriteLine("Bike engine stopped.");
 }
 
-// ------------------------------
 // TASK 5: OOP - Electronics Store
-// ------------------------------
 abstract class ElectronicDevice
 {
     private string brand;
@@ -266,9 +255,7 @@ class ElectronicsStore
     }
 }
 
-// ------------------------------
 // MAIN PROGRAM
-// ------------------------------
 class Program
 {
     static void Main()
